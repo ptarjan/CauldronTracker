@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.12
+- Update Interface to 120107 for patch 12.1.7
+
 ## 1.0.11
 - Update Interface to 120105 for patch 12.1.5
 
